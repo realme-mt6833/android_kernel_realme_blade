@@ -6600,6 +6600,7 @@ static int select_idle_sibling(struct task_struct *p, int prev, int target)
  * cpu id or
  * -1 if target CPU is not found
  */
+#ifdef CONFIG_MTK_SCHED_EXTENSION
 int find_best_idle_cpu(struct task_struct *p, bool prefer_idle)
 {
 	int i;
@@ -6645,6 +6646,7 @@ find_idle_cpu:
 
 	return best_idle_cpu;
 }
+#endif
 
 #ifdef CONFIG_ARM64
 static void arch_get_cluster_cpus(struct cpumask *cpus, int cluster_id)
@@ -6676,6 +6678,7 @@ static void arch_get_cluster_cpus(struct cpumask *cpus, int socket_id)
 
 
 /* To find a CPU with max spare capacity in the same cluster with target */
+#ifdef CONFIG_MTK_SCHED_EXTENSION
 static
 int select_max_spare_capacity(struct task_struct *p, int target)
 {
@@ -6733,10 +6736,12 @@ int select_max_spare_capacity(struct task_struct *p, int target)
 	else
 		return task_cpu(p);
 }
+#endif
 
 static int
 ___select_idle_sibling(struct task_struct *p, int prev_cpu, int new_cpu)
 {
+#ifdef CONFIG_MTK_SCHED_EXTENSION
 	if (sched_feat(SCHED_MTK_EAS)) {
 #ifdef CONFIG_SCHED_TUNE
 		bool prefer_idle = uclamp_latency_sensitive(p) > 0;
@@ -6751,6 +6756,7 @@ ___select_idle_sibling(struct task_struct *p, int prev_cpu, int new_cpu)
 		else
 			new_cpu = select_max_spare_capacity(p, new_cpu);
 	} else
+#endif
 		new_cpu = select_idle_sibling(p, prev_cpu, new_cpu);
 
 	return new_cpu;
