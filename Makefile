@@ -15,6 +15,10 @@ NAME = "People's Front"
 PHONY := _all
 _all:
 
+ifeq ($(MAKECMDGOALS),)
+MAKECMDGOALS := Image.gz
+endif
+
 # o Do not use make's built-in rules and variables
 #   (this increases performance and avoids hard-to-debug behaviour);
 # o Look for make include files relative to root of kernel src
