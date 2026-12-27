@@ -1242,6 +1242,149 @@ struct IMGSENSOR_HW_POWER_SEQ sensor_power_sequence[] = {
 		},
 	},
 #endif
+#if defined(HI1336_MIPI_RAW_BLADE)
+	{
+		SENSOR_DRVNAME_HI1336_MIPI_RAW_BLADE,
+		{
+			{RST, Vol_Low, 1},
+			{DOVDD, Vol_1800, 2},
+			{AFVDD, Vol_2800, 2},
+			{AVDD, Vol_2800, 2},
+			{DVDD, Vol_1100, 2},
+			{SensorMCLK, Vol_High, 2},
+			{RST, Vol_High, 1},
+		},
+	},
+#endif
+#if defined(HI556_MIPI_RAW_BLADE)
+	{
+		SENSOR_DRVNAME_HI556_MIPI_RAW_BLADE,
+		{
+			{PDN, Vol_High, 1},
+			{RST, Vol_Low, 0},
+			{DOVDD, Vol_1800, 1},
+			{AVDD, Vol_High, 1},
+			{DVDD, Vol_High, 2},
+			{SensorMCLK, Vol_High, 5},
+			{RST, Vol_High, 2},
+		},
+	},
+#endif
+#if defined(BF20A1_MIPI_RAW_BLADE)
+	{
+		SENSOR_DRVNAME_BF20A1_MIPI_RAW_BLADE,
+		{
+			{PDN, Vol_High, 1},
+			{RST, Vol_Low, 0},
+			{DOVDD, Vol_1800, 1},
+			{AVDD, Vol_High, 1},
+			{SensorMCLK, Vol_High, 1},
+			{RST, Vol_High, 1},
+			{RST, Vol_Low, 1},
+		},
+	},
+#endif
+#if defined(GC030A_MIPI_RAW_BLADE)
+	{
+		SENSOR_DRVNAME_GC030A_MIPI_RAW_BLADE,
+		{
+			{RST, Vol_Low, 0},
+			{DOVDD, Vol_1800, 1},
+			{SensorMCLK, Vol_High, 1},
+			{AVDD, Vol_High, 1},
+			{RST, Vol_High, 1},
+			{RST, Vol_Low, 1},
+		},
+	},
+#endif
+#if defined(SC800CS_MIPI_RAW_BLADE)
+	{
+		SENSOR_DRVNAME_SC800CS_MIPI_RAW_BLADE,
+		{
+			{PDN, Vol_High, 1},
+			{RST, Vol_Low, 0},
+			{DOVDD, Vol_2800, 1},
+			{DVDD, Vol_High, 2},
+			{AVDD, Vol_High, 1},
+			{SensorMCLK, Vol_High, 5},
+			{RST, Vol_High, 2},
+		},
+	},
+#endif
+#if defined(SC201CS_MIPI_MONO_BLADE)
+	{
+		SENSOR_DRVNAME_SC201CS_MIPI_MONO_BLADE,
+		{
+			{RST, Vol_Low, 0},
+			{DOVDD, Vol_1800, 1},
+			{AVDD, Vol_High, 1},
+			{RST, Vol_High, 2},
+			{RST, Vol_Low, 2},
+			{RST, Vol_High, 2},
+			{SensorMCLK, Vol_High, 5},
+		},
+	},
+#endif
+#if defined(C2599_MIPI_MONO_BLADE)
+	{
+		SENSOR_DRVNAME_C2599_MIPI_MONO_BLADE,
+		{
+			{PDN, Vol_High, 1},
+			{RST, Vol_Low, 0},
+			{DOVDD, Vol_1800, 1},
+			{AVDD, Vol_High, 1},
+			{RST, Vol_High, 5},
+			{SensorMCLK, Vol_High, 1},
+		},
+	},
+#endif
+#if defined(HI5021SQT_MIPI_RAW_BLADE)
+	{
+		SENSOR_DRVNAME_HI5021SQT_MIPI_RAW_BLADE,
+		{
+			{RST, Vol_Low, 1},
+			{DOVDD, Vol_1800, 2},
+			{DVDD, Vol_High, 2},
+			{PDN, Vol_High, 2},
+			{AVDD, Vol_High, 2},
+			{RST, Vol_High, 2},
+			{PDN, Vol_Low, 1},
+			{AFVDD, Vol_2800, 2},
+			{SensorMCLK, Vol_High, 2},
+		},
+	},
+#endif
+#if defined(S5KJN103_MIPI_RAW_BLADE)
+	{
+		SENSOR_DRVNAME_S5KJN103_MIPI_RAW_BLADE,
+		{
+			{RST, Vol_Low, 1},
+			{DOVDD, Vol_1800, 0},
+			{DVDD, Vol_High, 1},
+			{PDN, Vol_High, 2},
+			{AVDD, Vol_High, 5},
+			{AFVDD, Vol_2800, 0},
+			{RST, Vol_High, 2},
+			{PDN, Vol_Low, 1},
+			{SensorMCLK, Vol_High, 10},
+		},
+	},
+#endif
+#if defined(SC201CS_MIPI_RAW_BLADE)
+	{
+		SENSOR_DRVNAME_SC201CS_MIPI_RAW_BLADE,
+		{
+			{PDN, Vol_High, 1},
+			{RST, Vol_Low, 0},
+			{DOVDD, Vol_1800, 1},
+			{AVDD, Vol_High, 1},
+			{RST, Vol_High, 2},
+			{RST, Vol_Low, 2},
+			{RST, Vol_High, 2},
+			{SensorMCLK, Vol_High, 5},
+		},
+	},
+#endif
 	/* add new sensor before this line */
 	{NULL,},
 };

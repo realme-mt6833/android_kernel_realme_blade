@@ -616,6 +616,30 @@
 #define OV64B_SENSOR_ID_APOLLOF                  0x5669
 #define SENSOR_DRVNAME_OV64B_MIPI_RAW_APOLLOF "ov64b_mipi_raw_apollof"
 
+/* realme 9i 5G (blade) */
+#define S5KJN103_SENSOR_ID                         0x38E1
+#define SENSOR_ID_OFFSET_BLADE                     0xa
+#define HI556_SENSOR_ID_BLADE                      (0x0556 + SENSOR_ID_OFFSET_BLADE)
+#define SENSOR_DRVNAME_HI556_MIPI_RAW_BLADE        "hi556_mipi_raw_blade"
+#define HI1336_SENSOR_ID_BLADE                     0x01336
+#define SENSOR_DRVNAME_HI1336_MIPI_RAW_BLADE       "hi1336_mipi_raw_blade"
+#define BF20A1_SENSOR_ID_BLADE                     0x020a1
+#define SENSOR_DRVNAME_BF20A1_MIPI_RAW_BLADE       "bf20a1_mipi_raw_blade"
+#define HI5021SQT_SENSOR_ID_BLADE                  0x5021
+#define SENSOR_DRVNAME_HI5021SQT_MIPI_RAW_BLADE    "hi5021sqt_mipi_raw_blade"
+#define S5KJN103_SENSOR_ID_BLADE                   0x38E8
+#define SENSOR_DRVNAME_S5KJN103_MIPI_RAW_BLADE     "s5kjn103_mipi_raw_blade"
+#define SC800CS_SENSOR_ID_BLADE                    0xd126
+#define SENSOR_DRVNAME_SC800CS_MIPI_RAW_BLADE      "sc800cs_mipi_raw_blade"
+#define SC201CS_SENSOR_ID_BLADE                    0xeb2d
+#define SENSOR_DRVNAME_SC201CS_MIPI_MONO_BLADE     "sc201cs_mipi_mono_blade"
+#define GC030A_SENSOR_ID_BLADE                     0x030a
+#define SENSOR_DRVNAME_GC030A_MIPI_RAW_BLADE       "gc030a_mipi_raw_blade"
+#define C2599_SENSOR_ID_BLADE                      0x020e
+#define SENSOR_DRVNAME_C2599_MIPI_MONO_BLADE       "c2599_mipi_mono_blade"
+#define SC201CS1_SENSOR_ID_BLADE                   0xeb2c
+#define SENSOR_DRVNAME_SC201CS_MIPI_RAW_BLADE      "sc201cs_mipi_raw_blade"
+
 /******************************************************************************
  *
  ******************************************************************************/

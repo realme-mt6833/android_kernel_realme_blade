@@ -32,6 +32,12 @@ struct stCAM_CAL_LIST_STRUCT g_camCalList[] = {
 	{S5K3P9SP_SENSOR_ID_APOLLOF, 0xA8, Common_read_region},
 	{OV02B10_SENSOR_ID_APOLLOF, 0xA4, Common_read_region},
 	{OV64B_SENSOR_ID_APOLLOF, 0xA0, Common_read_region, MAX_EEPROM_SIZE_16K},
+	{HI5021SQT_SENSOR_ID_BLADE, 0xA0, Common_read_region, MAX_EEPROM_SIZE_16K},
+	{HI1336_SENSOR_ID_BLADE, 0xA0, Common_read_region, MAX_EEPROM_SIZE_16K},
+	{SC800CS_SENSOR_ID_BLADE, 0xA0, Common_read_region},
+	{HI556_SENSOR_ID_BLADE, 0x40, Hi556_read_region, MAX_EEPROM_SIZE_16K},
+	{SC201CS1_SENSOR_ID_BLADE, 0xA4, Common_read_region, MAX_EEPROM_SIZE_16K},
+	{S5KJN103_SENSOR_ID_BLADE, 0xA0, Common_read_region, MAX_EEPROM_SIZE_16K},
 	/*  ADD before this line */
 	{0, 0, 0}       /*end of list */
 };
